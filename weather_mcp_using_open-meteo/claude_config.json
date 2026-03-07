@@ -1,0 +1,36 @@
+{
+  "_comment": "Claude Desktop MCP Configuration — paste into claude_desktop_config.json",
+  "_locations": {
+    "macOS":   "~/Library/Application Support/Claude/claude_desktop_config.json",
+    "Windows": "%APPDATA%\\Claude\\claude_desktop_config.json"
+  },
+  "mcpServers": {
+    "filesystem": {
+      "_comment": "Built-in server — auto-downloaded via npx. Change paths to YOUR directories.",
+      "command": "npx",
+      "args": [
+        "-y",
+        "@modelcontextprotocol/server-filesystem",
+        "/Users/yourname/Documents",
+        "/Users/yourname/Desktop"
+      ]
+    },
+    "weather": {
+      "_comment": "Custom weather server. Replace the path with your ABSOLUTE path to server.py",
+      "command": "python",
+      "args": [
+        "/absolute/path/to/weather-mcp/server.py"
+      ]
+    },
+    "weather-uv": {
+      "_comment": "Alternative: using uv as package manager (faster)",
+      "command": "uv",
+      "args": [
+        "--directory",
+        "/absolute/path/to/weather-mcp",
+        "run",
+        "server.py"
+      ]
+    }
+  }
+}
