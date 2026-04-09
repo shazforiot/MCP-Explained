@@ -2,6 +2,14 @@
 
 > Demo project from the YouTube video: **"What is MCP? Model Context Protocol Explained (2026)"**
 
+<div align="center">
+  <h3>MCP Tutorial: Connect Claude to Any Tool (2026)</h3>
+  <a href="https://www.youtube.com/watch?v=40k3SIwlFVM">
+    <img src="https://img.youtube.com/vi/40k3SIwlFVM/maxresdefault.jpg" alt="Watch the MCP Tutorial" style="width:100%; max-width:600px;">
+  </a>
+  <p><i>Click the image to watch the MCP guide on YouTube</i></p>
+</div>
+
 This is a minimal **Model Context Protocol (MCP) server** written in Python. It exposes two tools that an AI assistant can call:
 
 | Tool | Description |
